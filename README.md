@@ -28,4 +28,4 @@ To get started with the latest version of Bloom-AFK-Sniper-Task-Runner, please v
 👉 **[Download from Releases](../../releases)**
 
 Check the release notes for instructions on how to apply your license key, configure your settings, and set up your environment variables.
-                                                    
+                                                     
